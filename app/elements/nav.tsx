@@ -7,7 +7,7 @@ function NavItem({ children, activePage }: { children: React.ReactNode, activePa
         <a className="flex h-full w-full items-center justify-center
          font-bold hover:bg-gray-600 z-5"
          href={isHome ? "/" : "/" + children}>
-            <text href={isHome ? "/" : "/" + children}  className={isActive ? "underline underline-offset-4 decoration-2" : ""}>{children}</text>
+            <label href={isHome ? "/" : "/" + children}  className={isActive ? "underline underline-offset-4 decoration-2" : ""}>{children}</label>
         </a>
     );
 }
